@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ben Lufuta</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">BL</div>
+    <ul class="nav-links">
+      <li><a href="#about">home</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1 class="hero-name">Ben <span>Lufuta</span></h1>
+    <p class="hero-role">Computer Science Student &amp; Aspiring Software Engineer</p>
+    <div class="hero-tags">
+      <span class="hero-tag">Software Engineering</span>
+      <span class="hero-tag">Backend Development</span>
+      <span class="hero-tag">Cloud Computing</span>
+      <span class="hero-tag">DevOps</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="https://github.com/benlufuta" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <!-- <div class="section-label">// about</div> -->
+    <h2>About Me</h2>
+    <p class="about-text">
+      I'm a <strong>Computer Science student</strong> graduating in May 2027, focused on building backend systems and cloud infrastructure that are clean, efficient, and built to last. I enjoy turning real problems into reliable software — from REST APIs to cloud-deployed services.<br><br>
+      Outside of class, I'm sharpening my <strong>data structures &amp; algorithms</strong> skills through consistent LeetCode practice, and progressively learning AWS — starting with S3, CloudFront, and Route 53.
+    </p>
+
+    <div class="tech-grid">
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"></div>
+        <span class="tech-label">Java</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot"></div>
+        <span class="tech-label">Spring Boot</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"></div>
+        <span class="tech-label">Python</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"></div>
+        <span class="tech-label">MySQL</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" style="width:52px;height:52px"></div>
+        <span class="tech-label">AWS</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="filter:invert(1)"></div>
+        <span class="tech-label">GitHub</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"></div>
+        <span class="tech-label">Git</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"></div>
+        <span class="tech-label">Linux</span>
+      </div>
+      <div class="tech-item">
+        <div class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="Maven"></div>
+        <span class="tech-label">Maven</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <!--<div class="section-label">// projects</div> -->
+    <h2>Things I've Built</h2>
+    <div class="projects-list">
+
+      <div class="project-item">
+        <div class="project-left">
+          <p class="project-num">01</p>
+          <p class="project-name">HireLog API</p>
+          <p class="project-desc">A REST API for tracking job applications through their full lifecycle. Built with Spring Boot and MySQL with a clean layered architecture. Designed for eventual deployment on AWS with RDS and Elastic Beanstalk.</p>
+          <div class="project-tags">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">Spring Boot</span>
+            <span class="project-tag">MySQL</span>
+            <span class="project-tag">Spring Data JPA</span>
+            <span class="project-tag">Maven</span>
+            <span class="project-tag">AWS</span>
+          </div>
+          <a href="https://github.com/benlufuta/HireLog-API" target="_blank" class="project-link">GitHub →</a>
+        </div>
+        <span class="project-status status-active">In Progress</span>
+      </div>
+
+      <div class="project-item">
+        <div class="project-left">
+          <p class="project-num">02</p>
+          <p class="project-name">Expense Tracker</p>
+          <p class="project-desc">A command-line expense tracking app built in Python. Organized with a modular architecture separating core logic, I/O, and utilities — demonstrating clean, maintainable code structure.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">CLI</span>
+            <span class="project-tag">Modular Design</span>
+          </div>
+          <a href="https://github.com/benlufuta/Expense-Tracker" target="_blank" class="project-link">GitHub →</a>
+        </div>
+        <span class="project-status status-python">Python</span>
+      </div>
+
+      <div class="project-item">
+        <div class="project-left">
+          <p class="project-num">03</p>
+          <p class="project-name">LeetCode Solutions</p>
+          <p class="project-desc">A structured, growing collection of LeetCode solutions in Java — organized by difficulty with time and space complexity notes. An ongoing commitment to staying sharp on DSA fundamentals.</p>
+          <div class="project-tags">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">Data Structures</span>
+            <span class="project-tag">Algorithms</span>
+            <span class="project-tag">Interview Prep</span>
+          </div>
+          <a href="https://github.com/benlufuta/LeetCode-Java-Solutions" target="_blank" class="project-link">GitHub →</a>
+        </div>
+        <span class="project-status status-practice">Ongoing</span>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+  <!-- <div class="section-label">// contact</div> -->
+    <h2>Let's Connect</h2>
+    <div class="contact-inner">
+      <p>I'm open to internships, co-ops, and entry-level roles in software engineering, cloud computing, and AI/ML. If you're working on something interesting or just want to connect, feel free to reach out.</p>
+      <div class="contact-links">
+        <a href="mailto:your@email.com" class="btn btn-primary">Send an Email</a>
+        <a href="https://github.com/benlufuta" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" class="btn btn-ghost">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">© 2026 Ben Lufuta</span>
+    <div class="footer-links">
+      <a href="https://github.com/benlufuta" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+      <a href="mailto:example@email.com">Email</a>
+    </div>
+  </footer>
+
+</body>
+</html>
